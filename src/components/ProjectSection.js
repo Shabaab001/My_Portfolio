@@ -14,7 +14,7 @@ function ProjectSection() {
               My <span className="text-info">Projects</span>
             </h1>
             <div className="lead">I build products. Just like this website</div>
-            <div className="row my-5 pt-3">
+            <div className="row my-5 pt-3 justify-content-center">
               {projects.slice(0, 3).map((project) => (
                 <div key={project.id} className="col-12 col-md-4 my-2">
                   <ProjectCard project={project} />
