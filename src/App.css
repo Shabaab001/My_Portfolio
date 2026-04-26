@@ -1,0 +1,151 @@
+html {
+  scroll-behavior: smooth;
+}
+
+.scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.markdown img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+.project-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease !important;
+  border: none !important;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.project-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.12) !important;
+}
+
+/* ---------- PREMIUM AESTHETICS OVERRIDES ---------- */
+
+/* 1. Global Soft Gradient Background */
+body {
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%) !important;
+  background-attachment: fixed !important;
+}
+
+/* 2. Vibrant Modern Text Gradient instead of basic flat Bootstrap Info blue */
+.text-info {
+  background: linear-gradient(90deg, #667eea 0%, #764ba2 100%) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  font-weight: 600;
+}
+
+/* 3. Glassmorphism effect for light background elements (Navbar, About section) */
+.bg-light {
+  background: rgba(255, 255, 255, 0.6) !important;
+  backdrop-filter: blur(12px) !important;
+  border-top: 1px solid rgba(255,255,255,0.8);
+  border-bottom: 1px solid rgba(255,255,255,0.8);
+}
+
+.navbar {
+  background: rgba(255, 255, 255, 0.85) !important;
+  backdrop-filter: blur(15px) !important;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
+}
+
+/* 4. Upgrade Buttons */
+.btn-outline-info {
+  border-color: #764ba2 !important;
+  color: #764ba2 !important;
+  border-radius: 30px !important;
+  padding: 8px 24px !important;
+  transition: all 0.3s ease !important;
+}
+
+.btn-outline-info:hover {
+  background: linear-gradient(90deg, #667eea 0%, #764ba2 100%) !important;
+  color: white !important;
+  border-color: transparent !important;
+  box-shadow: 0 10px 20px rgba(118, 75, 162, 0.3);
+}
+
+/* 5. Rich Dark Footer instead of flat black */
+footer > div {
+  background: linear-gradient(135deg, #0f2027 0%, #203a43 50%, #2c5364 100%) !important;
+  border-top: 4px solid #764ba2;
+}
+
+/* ---------- START DARK MODE STYLES ---------- */
+body.dark-mode {
+  background: linear-gradient(135deg, #121212 0%, #1c1c1c 100%) !important;
+  color: #e0e0e0 !important;
+}
+
+body.dark-mode .bg-white,
+body.dark-mode .bg-light,
+body.dark-mode .card,
+body.dark-mode .navbar {
+  background: rgba(25, 25, 25, 0.85) !important;
+  border-color: rgba(255,255,255,0.1) !important;
+  color: #e0e0e0 !important;
+}
+
+body.dark-mode .text-dark,
+body.dark-mode .text-muted,
+body.dark-mode h1, 
+body.dark-mode h2, 
+body.dark-mode h3, 
+body.dark-mode h4, 
+body.dark-mode h5, 
+body.dark-mode p,
+body.dark-mode span:not(.text-info),
+body.dark-mode div.lead {
+  color: #e0e0e0 !important;
+}
+
+/* Fix navbar icon in dark mode */
+body.dark-mode .fa-bars,
+body.dark-mode .btn-outline-secondary .fa-moon {
+  color: #e0e0e0 !important;
+}
+
+body.dark-mode .card {
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5) !important;
+}
+
+body.dark-mode .btn-outline-info {
+  border-color: #a87edb !important;
+  color: #a87edb !important;
+}
+
+body.dark-mode .btn-outline-info:hover {
+  background: linear-gradient(90deg, #667eea 0%, #a87edb 100%) !important;
+  color: white !important;
+}
+
+/* ---------- NAVBAR LINK & HOVER STYLES ---------- */
+.navbar .nav-link, .navbar .navbar-brand, .navbar a.text-dark {
+  color: #222 !important;
+  transition: all 0.3s ease !important;
+}
+
+.navbar .nav-link:hover, .navbar .nav-link:focus, .navbar .nav-link:active {
+  color: #764ba2 !important;
+  transform: translateY(-2px);
+}
+
+body.dark-mode .navbar .nav-link, 
+body.dark-mode .navbar .navbar-brand, 
+body.dark-mode .navbar a.text-dark,
+body.dark-mode .navbar .nav-link.active {
+  color: #f1f1f1 !important;
+}
+
+body.dark-mode .navbar .nav-link:hover, 
+body.dark-mode .navbar .nav-link:focus, 
+body.dark-mode .navbar .nav-link:active {
+  color: #a87edb !important;
+  transform: translateY(-2px);
+  text-shadow: 0 0 8px rgba(168, 126, 219, 0.5);
+}
